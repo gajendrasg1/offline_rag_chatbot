@@ -1,0 +1,6 @@
+
+streamlit
+ollama
+pypdf
+faiss-cpu
+numpy
